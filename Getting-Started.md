@@ -67,7 +67,7 @@ Then, open the folder you made your GMSharp game project in. It should look some
 
 ![](https://raw.githubusercontent.com/wiki/Radfordhound/Gamemaker-Sharp/pictures/gettingstarted9.png)
 
-In a new explorer window, go back to the folder you extracted GM-Sharp to in the "installation" step. Then go to "GMSharp", "bin", and lastly, "Debug". You should see a file called "GMSharp.dll". Click on it to select it.
+In a new explorer window, go back to the folder you extracted GM-Sharp to in the "installation" step. Then go to "GMSharp", "Windows", "bin", and lastly, "Debug". You should see a file called "GMSharp.dll". Click on it to select it.
 
 ![](https://raw.githubusercontent.com/wiki/Radfordhound/Gamemaker-Sharp/pictures/gettingstarted10.png)
 
